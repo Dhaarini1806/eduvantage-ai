@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+backend-env/
+*.env
+
+# Node
+node_modules/
+dist/
+build/
+
+# Database
+*.sql
+*.sqlite3
+
+# IDE
+.idea/
+*.swp
